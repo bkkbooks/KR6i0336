@@ -2,12 +2,15 @@ canonical_identifier: bkk:krp/KR6i0336/v1
 canonical_location: https://kanripo.org/bkk/KR6i0336/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 楞伽阿跋多羅寶經會譯
   identifiers:
-    alt_id:
-    - X01n0008
+    krp: KR6i0336
+    cbeta: X01n0008
+    cbeta_old_id: X01n0008
+    authorityid: CA0001941
+    json_key: X0008
   source:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X01/X01n0008.xml
@@ -15,163 +18,79 @@ metadata:
   edition:
     short: bkk
 editions:
-- short: 卍續
-  label: 卍續
-  source_xml_id: wit.orig
-- short: X
+- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
 assets:
   parts:
-  - {seq: 0, filename: KR6i0336_000.yaml, hash: 'sha256:671070b9d0029f54cd874fb1e174593b146b43898e943d02095f8dac5446da8f'}
-  - {seq: 2, filename: KR6i0336_002.yaml, hash: 'sha256:d709705096ac343d46db8d10a6f282cf1b45f3ccc2983a8b8958b370979a133b'}
-  - {seq: 3, filename: KR6i0336_003.yaml, hash: 'sha256:cb81e73b673f244c5380ed2cc3975d8b1037f20db08d6cee38527abaf06fe5ef'}
-  - {seq: 4, filename: KR6i0336_004.yaml, hash: 'sha256:c5f17469921f19c25b8b433dd5e0cc04ddd21c3c650b140136a0a1ed98cd774c'}
-  - {seq: 5, filename: KR6i0336_005.yaml, hash: 'sha256:82013c77277baf84db11dadf4e6079217fd2f6141344c2970a209aeb8de7a22f'}
-  - {seq: 6, filename: KR6i0336_006.yaml, hash: 'sha256:0ef08429c47c183d19795883c81120539614af07707c6f8013d894ea89841891'}
-  - {seq: 7, filename: KR6i0336_007.yaml, hash: 'sha256:e7c9e14e70f112bc7efef17f00a2cfd83401622c07c0d7f37b5487564909874f'}
-  - {seq: 8, filename: KR6i0336_008.yaml, hash: 'sha256:f5b3ea2d66f171ff75b937c498bd1987f70b2c473692bba28aff7fbe4eb40cdd'}
-  - {seq: 9, filename: KR6i0336_009.yaml, hash: 'sha256:d541408272aa57ad89399d365d1f084adc96dca575cb523f1d5618734213cddf'}
+  - {seq: 0, filename: KR6i0336_000.yaml, hash: 'sha256:83c2c414b079dc048f011eecd23a65605d031e5d70773dc3f4bfe712e7082ab2'}
+  - {seq: 2, filename: KR6i0336_002.yaml, hash: 'sha256:6f1d6793060775375acb59860c8ff50f6fb62160338e70b9cb3b4cf952096f74'}
+  - {seq: 3, filename: KR6i0336_003.yaml, hash: 'sha256:b46af5a2f3604b9f0cb9555ac36e042878ef79e0057b739b49d2536a2846bd03'}
+  - {seq: 4, filename: KR6i0336_004.yaml, hash: 'sha256:416f34be8d43b9e9b3d3cab8022023bcb758120a621cf313008c0dc306a1f747'}
+  - {seq: 5, filename: KR6i0336_005.yaml, hash: 'sha256:b0b79f1b9ef13bcbb0bb8507b8b7dcc31b1fb54ebde6581c8b82143c0d543b6a'}
+  - {seq: 6, filename: KR6i0336_006.yaml, hash: 'sha256:4900da43d4580f9b84e286c71d3405755730c32f8242a4dd1047d7d0b23aec3c'}
+  - {seq: 7, filename: KR6i0336_007.yaml, hash: 'sha256:17bfb7aef493dd0a50da891b2c880833399c6dee8127ea73bba43f82300b1fc2'}
+  - {seq: 8, filename: KR6i0336_008.yaml, hash: 'sha256:30d00ff2e4c4871713424537d4ecf63eabb0de71d2ffa45a7a4c4429114c1e91'}
+  - {seq: 9, filename: KR6i0336_009.yaml, hash: 'sha256:de444c66056a29a1ba2baa8bfe35525e24e07388ade9097b1359f0a2fd257a63'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0336_000.markers.yaml, hash: 'sha256:78a6e1e5d3f6ef6b8632fc7a083c8bfa79a86897283973a708937253fd0eaf8e'}
-  - {seq: 2, role: markers, filename: assets/KR6i0336_002.markers.yaml, hash: 'sha256:f76a1f3c9b19af448b251ee307c53b29c92f16ad8bb801ace0aa6a6c381d6977'}
-  - {seq: 3, role: markers, filename: assets/KR6i0336_003.markers.yaml, hash: 'sha256:b8983f53e3c7671c9b460998d8160aec0e64d288d328e35dc5b69d5c8a30d57e'}
-  - {seq: 4, role: markers, filename: assets/KR6i0336_004.markers.yaml, hash: 'sha256:3437e9a414c51ebdab46b21fdf50a0f905ee589d84138388e7526c3a347172ee'}
-  - {seq: 5, role: markers, filename: assets/KR6i0336_005.markers.yaml, hash: 'sha256:7fe1a06d1734a784fc5d8779ca9b42a59a26a20cbf76ae738e87b0e105f66dd1'}
-  - {seq: 6, role: markers, filename: assets/KR6i0336_006.markers.yaml, hash: 'sha256:2ef5dbd703b0d3e54f92b7d70b822e00ae88332b0792b96f67c66ca7f62afbc5'}
-  - {seq: 7, role: markers, filename: assets/KR6i0336_007.markers.yaml, hash: 'sha256:e6506db562e668b3b2fb55cfda74a21ac20461b3e9b0f53c76ef83f00a7ce47e'}
-  - {seq: 8, role: markers, filename: assets/KR6i0336_008.markers.yaml, hash: 'sha256:e9ef591ef6b0d118d50ee7c0734edbafafb8cfe47bbf284354ffe212deb159b1'}
-  - {seq: 9, role: markers, filename: assets/KR6i0336_009.markers.yaml, hash: 'sha256:b434a999e376b2c6c9ae9f868ddfcd6753b681492c130ade8c64cf07ab4dfb10'}
+  - {seq: 0, role: markers, filename: assets/KR6i0336_000.markers.yaml, hash: 'sha256:ee599650a568c38b609fe4d90d8d0bd04615fa2cfcf8cdcbbf6d1f09a59de93e'}
+  - {seq: 2, role: markers, filename: assets/KR6i0336_002.markers.yaml, hash: 'sha256:a0ff3435e8172200114158fb4f8f3379c74baa4ca05254f1fcdebc3f5869a93c'}
+  - {seq: 3, role: markers, filename: assets/KR6i0336_003.markers.yaml, hash: 'sha256:248f76af22b21c196e4449cf0adada6a940bd77ef00a8258b0691cff6050f0c0'}
+  - {seq: 4, role: markers, filename: assets/KR6i0336_004.markers.yaml, hash: 'sha256:1cf235a2474c9c887fb5fba2f688099399e770ba8fb222d0cabeb7bb875aecbc'}
+  - {seq: 5, role: markers, filename: assets/KR6i0336_005.markers.yaml, hash: 'sha256:48d3d1ae4efcee9b91da6e670e43951ded28f511028bcbeaef200016bac86625'}
+  - {seq: 6, role: markers, filename: assets/KR6i0336_006.markers.yaml, hash: 'sha256:5c1e32159a2fd111161056ab998c11953351de0b001d4df461c029500bfe8756'}
+  - {seq: 7, role: markers, filename: assets/KR6i0336_007.markers.yaml, hash: 'sha256:8cadfb43362b2190ab73fe0a2c75c34a15595d8198635ffb7d08f8f88093a973'}
+  - {seq: 8, role: markers, filename: assets/KR6i0336_008.markers.yaml, hash: 'sha256:6649d2d46b79f6c8fd6ecf6659e756ef297c81e4da7cb0dc96a9a6e6d73b51f6'}
+  - {seq: 9, role: markers, filename: assets/KR6i0336_009.markers.yaml, hash: 'sha256:8af565274f1504115d03d95d4fe0d65cfabce03ffe2e30f1f12f0fd7f85eff7b'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6i0336_X_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6i0336_X_000-mulu-1, span: [front, 0, 0]}
   label: No. 8-A 楞伽會譯序
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6i0336_X_1a-juan-start
-    span:
-    - body
-    - 0
-    - 17578
+- ref: {seq: 2, marker_id: KR6i0336_X_1a-juan-start, span: [body, 0, 17578]}
   label: 楞伽阿䟦多羅寶經會譯卷第一之上
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6i0336_X_1a-mulu-1
-    span:
-    - body
-    - 48
-    - 48
+- ref: {seq: 2, marker_id: KR6i0336_X_1a-mulu-1, span: [body, 48, 48]}
   label: 一切佛語心品第一
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6i0336_X_1b-juan-start
-    span:
-    - body
-    - 0
-    - 17517
+- ref: {seq: 3, marker_id: KR6i0336_X_1b-juan-start, span: [body, 0, 17517]}
   label: 楞伽阿䟦多羅寶經會譯卷第一之下
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0336_X_2a-juan-start
-    span:
-    - body
-    - 0
-    - 17569
+- ref: {seq: 4, marker_id: KR6i0336_X_2a-juan-start, span: [body, 0, 17569]}
   label: 楞伽阿䟦多羅寶經會譯卷第二之上
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6i0336_X_2a-mulu-1
-    span:
-    - body
-    - 48
-    - 48
+- ref: {seq: 4, marker_id: KR6i0336_X_2a-mulu-1, span: [body, 48, 48]}
   label: 一切佛語心品第二
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6i0336_X_2b-juan-start
-    span:
-    - body
-    - 0
-    - 18167
+- ref: {seq: 5, marker_id: KR6i0336_X_2b-juan-start, span: [body, 0, 18167]}
   label: 楞伽阿䟦多羅寶經會譯卷第二之下
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0336_X_3a-juan-start
-    span:
-    - body
-    - 0
-    - 14192
+- ref: {seq: 6, marker_id: KR6i0336_X_3a-juan-start, span: [body, 0, 14192]}
   label: 楞伽阿䟦多羅寶經會譯卷第三之上
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6i0336_X_3a-mulu-1
-    span:
-    - body
-    - 48
-    - 48
+- ref: {seq: 6, marker_id: KR6i0336_X_3a-mulu-1, span: [body, 48, 48]}
   label: 一切佛語心品第三
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6i0336_X_3b-juan-start
-    span:
-    - body
-    - 0
-    - 16764
+- ref: {seq: 7, marker_id: KR6i0336_X_3b-juan-start, span: [body, 0, 16764]}
   label: 楞伽阿䟦多羅寶經會譯卷第三之下
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6i0336_X_4a-juan-start
-    span:
-    - body
-    - 0
-    - 20450
+- ref: {seq: 8, marker_id: KR6i0336_X_4a-juan-start, span: [body, 0, 20450]}
   label: 楞伽阿䟦多羅寶經會譯卷第四之上
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6i0336_X_4a-mulu-1
-    span:
-    - body
-    - 48
-    - 48
+- ref: {seq: 8, marker_id: KR6i0336_X_4a-mulu-1, span: [body, 48, 48]}
   label: 一切佛語心品第四
   type: mulu
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6i0336_X_4b-juan-start
-    span:
-    - body
-    - 0
-    - 22849
+- ref: {seq: 9, marker_id: KR6i0336_X_4b-juan-start, span: [body, 0, 22849]}
   label: 楞伽阿䟦多羅寶經會譯卷第四之下
   type: juan
   level: 1
-hash: sha256:d537b9969b2642b81c7128d5dd19c597ab512412e7e3ed3ea5b2757a89e71d52
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+hash: sha256:fd770639a969d405a1b54aacf03ee990b828741a1b09457e351db66445ca4f3f

@@ -8,7 +8,7 @@ body:
   hash: sha256:e00dc44b4728110db3ce8c2880cb4966eac8ecd94e706f66e767b06bd349ced6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 楞伽阿䟦多羅寶經會譯卷第一之上, id: KR6i0336_X_1a-juan-start, juan_n: 1a, jhead: 楞伽阿䟦多羅寶經會譯卷第一之上}
-  - {type: 其他, offset: 48, content: 一切佛語心品第一, id: KR6i0336_X_1a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 48, content: 一切佛語心品第一, id: KR6i0336_X_1a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 17578, content: 楞伽阿䟦多羅寶經會譯卷第一之上, id: KR6i0336_X_1a-juan-end, juan_n: 1a, jhead: 楞伽阿䟦多羅寶經會譯卷第一之上}
 metadata:
   title: 楞伽阿跋多羅寶經會譯
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X01/X01n0008.xml
     old_id: X01n0008
-hash: sha256:42705b1791bfa6a355f486d21cdaaa2be4d3587297171a9fbfb1d40b026970c8
+hash: sha256:6f1d6793060775375acb59860c8ff50f6fb62160338e70b9cb3b4cf952096f74
